@@ -1,5 +1,11 @@
 # ternary-models
 
+> **This project has stopped.** The main scheme (TritPlane-3) uses about 9 bits per
+> weight. On 7 weight tensors from Qwen3, Qwen2-VL and Whisper, plain INT4 at about
+> 5 bits per weight had less error (8.0% vs 9.3%, mean). Use GGUF or another INT4 or
+> INT8 format instead. The Hugging Face models are not maintained and may be
+> unavailable.
+
 Pre-quantized models produced with
 [ternary-quant](https://github.com/Asad-Ismail/ternary-quant) and published on
 [Hugging Face](https://huggingface.co/AsadIsmail).
